@@ -10,6 +10,7 @@ Portfolio: https://Olamidipupo-favour.github.io/
 ******************************************************************************************************************/
 
 """
+import utils.session
 class hashmap:
     def __init__(self,buckets:int):
         self.__buckets=buckets    
